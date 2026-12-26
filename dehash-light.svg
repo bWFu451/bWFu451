@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 60" width="600" height="60" role="img" aria-label="Why so serious?"><title>Why so serious?</title><style>text{font:600 26px ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono",monospace;text-anchor:middle}
-.h{fill:#8b949e}.t{fill:#1f2328}
+.h{fill:#8b949e}.t{fill:#59636e}
 g{opacity:0;animation:10.48s step-end infinite}
 .s{animation-name:s}.f{animation-name:f}.e{animation-name:e}
 @keyframes s{0%{opacity:1}13.359%,to{opacity:0}}
