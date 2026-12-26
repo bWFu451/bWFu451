@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="typing-dark.svg" />
-  <img src="typing-light.svg" width="600" alt="Why so serious?" />
+  <source media="(prefers-color-scheme: dark)" srcset="dehash-dark.svg" />
+  <img src="dehash-light.svg" width="600" alt="Why so serious?" />
 </picture>
 
 <br>
