@@ -1,6 +1,11 @@
 <div align="center">
 
-> Why so serious?
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="typing-dark.svg" />
+  <img src="typing-light.svg" width="600" alt="Why so serious?" />
+</picture>
+
+<br>
 
 <img src="joker.gif" width="480" alt="" />
 
